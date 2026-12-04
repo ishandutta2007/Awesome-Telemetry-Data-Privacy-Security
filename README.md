@@ -210,3 +210,12 @@ Thank you for exploring **Awesome-Telemetry-Data-Privacy-Security**! 🙏 If you
 
 
 - This is a **community-curated** list — not exhaustive and not an endorsement.
+
+## Star History
+
+<a href="https://star-history.com/#ishandutta2007/Awesome-Telemetry-Data-Privacy-Security&Timeline" align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/ishandutta2007_Awesome-Telemetry-Data-Privacy-Security_growth.svg">
+    <img alt="Star History Chart" src="assets/ishandutta2007_Awesome-Telemetry-Data-Privacy-Security_growth.svg">
+  </picture>
+</a>
